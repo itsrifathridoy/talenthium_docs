@@ -1,0 +1,116 @@
+site_name: Talenthium Documentation
+site_description: A platform for developers to grow, showcase, and get discovered
+site_url: https://talenthium.com
+repo_url: https://github.com/your-repo/talenthium-app
+repo_name: talenthium-app
+edit_uri: edit/main/talenthium_docs/docs/
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/lightbulb-outline
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/lightbulb
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.copy
+    - content.code.select
+    - content.action.edit
+    - content.action.view
+
+plugins:
+  - search
+  - glightbox
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:pymdownx.emoji.twemoji
+      emoji_generator: !!python/name:pymdownx.emoji.to_svg
+  - attr_list
+  - md_in_html
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - toc:
+      toc_depth: 3
+      permalink: true
+  - tables
+  - footnotes
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/your-repo/talenthium-app
+    - icon: fontawesome/brands/linkedin
+      link: https://linkedin.com
+    - icon: fontawesome/brands/twitter
+      link: https://twitter.com
+  version:
+    provider: mike
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Overview: getting-started/overview.md
+      - Installation: getting-started/installation.md
+      - Quick Start: getting-started/quick-start.md
+  - Platform Guide:
+      - Features Overview: features.md
+      - Users & Roles: platform/users-roles.md
+      - Use Cases: platform/use-cases.md
+  - Developer Guide:
+      - Registration & Onboarding: developer-guide/registration.md
+      - Projects Management: developer-guide/projects.md
+      - Portfolio & CV: developer-guide/portfolio.md
+      - Job Applications: developer-guide/job-applications.md
+      - Mock Interviews: developer-guide/mock-interviews.md
+      - Pair Programming: developer-guide/pair-programming.md
+      - Mentorship: developer-guide/mentorship.md
+  - Recruiter Guide:
+      - Getting Started: recruiter-guide/getting-started.md
+      - Job Postings: recruiter-guide/job-postings.md
+      - Candidate Discovery: recruiter-guide/candidate-discovery.md
+      - Shortlisting: recruiter-guide/shortlisting.md
+      - Interview Management: recruiter-guide/interview-management.md
+  - Mentor Guide:
+      - Mentor Program: mentor-guide/mentor-program.md
+      - Eligibility & Requirements: mentor-guide/eligibility.md
+      - Mentorship Sessions: mentor-guide/sessions.md
+  - Admin Guide:
+      - Dashboard: admin-guide/dashboard.md
+      - User Moderation: admin-guide/moderation.md
+      - Content Management: admin-guide/content-management.md
+  - Architecture:
+      - System Overview: architecture/overview.md
+      - Technology Stack: architecture/tech-stack.md
+      - API Documentation: architecture/api.md
+  - FAQ: faq.md
+  - Contributing: contributing.md

@@ -1,0 +1,372 @@
+/* Talenthium Documentation Custom Styles */
+
+/* Root Variables */
+:root {
+  --md-primary-fg-color: #4f46e5;
+  --md-primary-fg-color--light: #6366f1;
+  --md-primary-fg-color--dark: #4338ca;
+  --md-accent-fg-color: #06b6d4;
+}
+
+/* Custom Heading Styles */
+h1 {
+  border-bottom: 3px solid var(--md-primary-fg-color);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Code Block Customization */
+.highlight {
+  border-radius: 8px;
+  line-height: 1.5;
+}
+
+code {
+  background-color: rgba(79, 70, 229, 0.1);
+  padding: 0.125rem 0.5rem;
+  border-radius: 4px;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+}
+
+pre code {
+  background-color: transparent;
+  padding: 0;
+}
+
+/* Card/Box Styling */
+.admonition {
+  border-radius: 8px;
+  border-left: 4px solid var(--md-primary-fg-color);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.admonition.note {
+  border-left-color: #3b82f6;
+  background-color: rgba(59, 130, 246, 0.05);
+}
+
+.admonition.warning {
+  border-left-color: #f59e0b;
+  background-color: rgba(245, 158, 11, 0.05);
+}
+
+.admonition.danger {
+  border-left-color: #ef4444;
+  background-color: rgba(239, 68, 68, 0.05);
+}
+
+.admonition.success {
+  border-left-color: #10b981;
+  background-color: rgba(16, 185, 129, 0.05);
+}
+
+.admonition.tip {
+  border-left-color: #06b6d4;
+  background-color: rgba(6, 182, 212, 0.05);
+}
+
+/* Table Styling */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0;
+}
+
+table thead {
+  background-color: var(--md-primary-fg-color);
+  color: white;
+}
+
+table th,
+table td {
+  padding: 0.75rem;
+  border: 1px solid #e5e7eb;
+}
+
+table tbody tr:nth-child(odd) {
+  background-color: rgba(79, 70, 229, 0.02);
+}
+
+table tbody tr:hover {
+  background-color: rgba(79, 70, 229, 0.05);
+}
+
+/* Link Styling */
+a {
+  color: var(--md-primary-fg-color);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--md-primary-fg-color--dark);
+  text-decoration: underline;
+}
+
+/* List Styling */
+ul, ol {
+  margin: 1rem 0;
+  padding-left: 2rem;
+}
+
+li {
+  margin: 0.5rem 0;
+  line-height: 1.6;
+}
+
+/* Task List Styling */
+.task-list-item {
+  list-style: none;
+  margin-left: -2rem;
+}
+
+.task-list-item input[type="checkbox"] {
+  margin-right: 0.5rem;
+}
+
+/* Button Styling */
+.md-button {
+  border-radius: 6px;
+  padding: 0.5rem 1.5rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.md-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+/* Image Styling */
+img {
+  border-radius: 8px;
+  max-width: 100%;
+  height: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Blockquote Styling */
+blockquote {
+  border-left: 4px solid var(--md-primary-fg-color);
+  padding: 1rem;
+  margin: 1rem 0;
+  background-color: rgba(79, 70, 229, 0.05);
+  border-radius: 4px;
+  font-style: italic;
+}
+
+/* Navigation Tabs */
+.md-tabs {
+  background-color: #f9fafb;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.md-tabs__item {
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.md-tabs__item:hover {
+  border-bottom-color: var(--md-primary-fg-color);
+  background-color: rgba(79, 70, 229, 0.05);
+}
+
+.md-tabs__item.md-tabs__item--active {
+  border-bottom-color: var(--md-primary-fg-color);
+  color: var(--md-primary-fg-color);
+}
+
+/* Sidebar Navigation */
+.md-nav__item {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+
+.md-nav__link {
+  color: #374151;
+  transition: color 0.2s ease;
+}
+
+.md-nav__link:hover {
+  color: var(--md-primary-fg-color);
+}
+
+.md-nav__link.md-nav__link--active {
+  color: var(--md-primary-fg-color);
+  font-weight: 600;
+  border-left: 3px solid var(--md-primary-fg-color);
+  padding-left: calc(1rem - 3px);
+}
+
+/* Breadcrumb Styling */
+.md-breadcrumbs {
+  margin: 1rem 0;
+}
+
+.md-breadcrumbs__item {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+/* Search Box */
+.md-search__input {
+  border-radius: 6px;
+}
+
+.md-search__input:focus {
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+  border-color: var(--md-primary-fg-color);
+}
+
+/* Footer */
+.md-footer {
+  background-color: #1f2937;
+  color: #d1d5db;
+}
+
+.md-footer__link {
+  color: #9ca3af;
+  transition: color 0.2s ease;
+}
+
+.md-footer__link:hover {
+  color: var(--md-primary-fg-color);
+}
+
+/* Content Section */
+.md-content {
+  line-height: 1.7;
+  color: #374151;
+}
+
+/* Top-level Document Title */
+.md-content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--md-primary-fg-color);
+}
+
+/* Custom Classes for Documentation */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.feature-card {
+  padding: 1.5rem;
+  border-radius: 8px;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  transition: all 0.2s ease;
+}
+
+.feature-card:hover {
+  box-shadow: 0 10px 25px rgba(79, 70, 229, 0.1);
+  transform: translateY(-4px);
+  border-color: var(--md-primary-fg-color);
+}
+
+.feature-card h3 {
+  color: var(--md-primary-fg-color);
+  margin-top: 0;
+}
+
+/* Status Badge */
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-left: 0.5rem;
+}
+
+.status-badge.complete {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.status-badge.beta {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.experimental {
+  background-color: #fecaca;
+  color: #7f1d1d;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.875rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  table {
+    font-size: 0.875rem;
+  }
+
+  table th,
+  table td {
+    padding: 0.5rem;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .md-nav,
+  .md-header,
+  .md-footer {
+    display: none;
+  }
+
+  .md-content {
+    max-width: 100%;
+  }
+
+  a {
+    color: #4f46e5;
+  }
+
+  a::after {
+    content: " (" attr(href) ")";
+    font-size: 0.875rem;
+  }
+
+  h1 {
+    page-break-after: avoid;
+  }
+
+  h2,
+  h3 {
+    page-break-after: avoid;
+    orphans: 3;
+    widows: 3;
+  }
+}
